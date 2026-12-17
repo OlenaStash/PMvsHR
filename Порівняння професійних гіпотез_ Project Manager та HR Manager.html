@@ -156,7 +156,7 @@ document.querySelectorAll('.toggle').forEach(t=>t.addEventListener('click',e=>{
  const v=e.target.dataset.v;if(!v)return;document.body.dataset.v=v;
  document.querySelectorAll('.toggle button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
 }));
-// reveal
+
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.row').forEach(r=>io.observe(r));
 // progress + active nav
